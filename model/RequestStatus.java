@@ -1,5 +1,5 @@
 package model;
 
-public class RequestStatus {
-    
+public enum RequestStatus {
+    PENDING, PARTIAL, FULFILLED, BACKORDERED, CANCELLED
 }
