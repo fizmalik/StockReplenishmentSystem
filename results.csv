@@ -1,0 +1,25 @@
+test,n,ms
+Sort: own MergeSort,1000,0.313
+Sort: Collections.sort,1000,0.443
+Search: HashMap (1000 lookups),1000,0.101
+Search: binary (1000 lookups),1000,0.200
+Search: linear (1000 lookups),1000,1.619
+Queue: submit + drain requests,1000,3.222
+Allocation: weighted split,1000,1.881
+Demand: aggregate + rank,1000,0.479
+Sort: own MergeSort,10000,2.268
+Sort: Collections.sort,10000,2.887
+Search: HashMap (1000 lookups),10000,0.034
+Search: binary (1000 lookups),10000,0.109
+Search: linear (1000 lookups),10000,10.784
+Queue: submit + drain requests,10000,24.326
+Allocation: weighted split,10000,8.371
+Demand: aggregate + rank,10000,1.066
+Sort: own MergeSort,100000,29.717
+Sort: Collections.sort,100000,28.631
+Search: HashMap (1000 lookups),100000,0.026
+Search: binary (1000 lookups),100000,0.121
+Search: linear (1000 lookups),100000,126.192
+Queue: submit + drain requests,100000,314.238
+Allocation: weighted split,100000,98.250
+Demand: aggregate + rank,100000,2.184
